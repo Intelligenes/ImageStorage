@@ -1,0 +1,1570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Astrix Medtech is a clinically driven translational deep-tech company developing evidence-based medical devices, airway management simulation platforms (SMART), and digital therapeutics.">
+    <meta name="keywords"
+        content="Airway Management Simulator, Medical Simulation India, Simulation-Based Healthcare Education, Deep-Tech MedTech, Clinical Skills Training, AI Medical Training Platform, Intubation Training Simulator, Translational Medicine, Medical Device Innovation India">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Astrix Medtech | Clinical Deep-Tech & Healthcare Simulation">
+    <meta property="og:description"
+        content="Developing evidence-based medical devices, scalable simulation platforms, and digital therapeutics for the future of healthcare.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://astrixmedtech.com">
+    <meta property="og:image" content="https://astrixmedtech.com/og-image.jpg">
+
+    <title>Astrix Medtech | Translational Clinical Deep-Tech</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            /* Color Palette */
+            --primary-bg: #FAFAFA;
+            /* Warm white */
+            --secondary-bg: #F0F2F5;
+            /* Soft grey */
+            --white: #FFFFFF;
+            --text-main: #2D3748;
+            --text-light: #4A5568;
+            --slate-blue: #3B4D61;
+
+            /* Accent */
+            --accent-gradient: linear-gradient(135deg, #FF416C, #396afc, #8E2DE2);
+
+            /* Shadows & Borders */
+            --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            --hover-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+            --border-radius: 16px;
+            --border-light: rgba(59, 77, 97, 0.1);
+
+            /* Typography */
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--primary-bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-family: var(--font-heading);
+            color: var(--slate-blue);
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* Utility Classes */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .section-padding {
+            padding: 6rem 0;
+        }
+
+        .bg-white {
+            background-color: var(--white);
+        }
+
+        .bg-soft {
+            background-color: var(--secondary-bg);
+        }
+
+        .text-gradient {
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gradient-divider {
+            height: 3px;
+            width: 80px;
+            background: var(--accent-gradient);
+            margin: 1.5rem 0;
+            border-radius: 2px;
+        }
+
+        .gradient-divider.center {
+            margin: 1.5rem auto;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            font-size: 0.95rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--accent-gradient);
+            color: white;
+            box-shadow: 0 4px 15px rgba(57, 106, 252, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(57, 106, 252, 0.4);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--slate-blue);
+            border: 2px solid var(--slate-blue);
+        }
+
+        .btn-outline:hover {
+            background: var(--slate-blue);
+            color: white;
+        }
+
+        /* Animations */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.5, 0, 0, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(250, 250, 250, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border-light);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--slate-blue);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .logo-img {
+            height: 100px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-family: var(--font-heading);
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-main);
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: #396afc;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-gradient);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            border: none;
+            background: transparent;
+            font-size: 1.5rem;
+            color: var(--slate-blue);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding-top: 80px;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(57, 106, 252, 0.05) 0%, rgba(250, 250, 250, 0) 70%);
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -20%;
+            left: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 65, 108, 0.05) 0%, rgba(250, 250, 250, 0) 70%);
+            border-radius: 50%;
+            z-index: -1;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p.lead {
+            font-size: 1.25rem;
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            max-width: 600px;
+        }
+
+        .badges {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            padding: 0.5rem 1rem;
+            background: var(--white);
+            border: 1px solid var(--border-light);
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--slate-blue);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+        }
+
+        .badge::before {
+            content: '';
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent-gradient);
+            margin-right: 8px;
+        }
+
+        .hero-btns {
+            display: flex;
+            gap: 1rem;
+        }
+
+        /* About Section */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+        }
+
+        .about-cards {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--card-shadow);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card::top-border {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: var(--accent-gradient);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--hover-shadow);
+        }
+
+        .card:hover::top-border {
+            opacity: 1;
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        /* SMART Section */
+        .smart-header {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 4rem auto;
+        }
+
+        .smart-header h2 {
+            font-size: 2.8rem;
+        }
+
+        .smart-header .subheadline {
+            font-size: 1.2rem;
+            font-weight: 500;
+            color: var(--slate-blue);
+        }
+
+        .smart-content-block {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+            align-items: start;
+        }
+
+        .smart-content-block.reverse {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .smart-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .smart-visual {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 3rem;
+            box-shadow: var(--card-shadow);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 400px;
+            position: relative;
+            overflow: hidden;
+            border: 1px solid var(--border-light);
+        }
+
+        /* Abstract UI Mockups */
+        .mock-ui {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .mock-header {
+            height: 20px;
+            width: 40%;
+            background: var(--secondary-bg);
+            border-radius: 4px;
+        }
+
+        .mock-chart {
+            height: 120px;
+            width: 100%;
+            background: linear-gradient(180deg, rgba(57, 106, 252, 0.1) 0%, rgba(250, 250, 250, 0) 100%);
+            border-bottom: 2px solid #396afc;
+            position: relative;
+            border-radius: 8px;
+        }
+
+        .mock-chart::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 30%;
+            width: 10px;
+            height: 10px;
+            background: #FF416C;
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(255, 65, 108, 0.5);
+        }
+
+        .mock-bars {
+            display: flex;
+            gap: 10px;
+            height: 80px;
+            align-items: flex-end;
+        }
+
+        .mock-bar {
+            width: 15%;
+            background: var(--secondary-bg);
+            border-radius: 4px 4px 0 0;
+        }
+
+        .mock-bar:nth-child(2) {
+            height: 60%;
+            background: var(--accent-gradient);
+        }
+
+        .mock-bar:nth-child(4) {
+            height: 80%;
+            background: var(--slate-blue);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: var(--border-radius);
+            border-left: 4px solid #396afc;
+            box-shadow: var(--card-shadow);
+        }
+
+        .feature-card h4 {
+            color: var(--slate-blue);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .feature-card p {
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        .exec-summary {
+            background: var(--accent-gradient);
+            padding: 3rem;
+            border-radius: var(--border-radius);
+            color: white;
+            text-align: center;
+            margin-top: 4rem;
+            box-shadow: 0 15px 30px rgba(57, 106, 252, 0.2);
+        }
+
+        .exec-summary h3 {
+            color: white;
+        }
+
+        .exec-summary p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.1rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* Science & Regulatory Section */
+        .timeline-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1.5rem;
+            margin-top: 3rem;
+            text-align: center;
+        }
+
+        .timeline-item {
+            background: var(--white);
+            padding: 2rem 1rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--card-shadow);
+            border-bottom: 3px solid #8E2DE2;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            color: var(--slate-blue);
+        }
+
+        /* Team Section */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .team-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 2.5rem 2rem;
+            text-align: center;
+            box-shadow: var(--card-shadow);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .team-card:hover {
+            box-shadow: var(--hover-shadow);
+            transform: translateY(-5px);
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: var(--secondary-bg);
+            margin: 0 auto 1.5rem auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            color: var(--text-light);
+            font-family: var(--font-heading);
+            border: 4px solid var(--white);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .profile-img::after {
+            content: '';
+            position: absolute;
+            top: -6px;
+            left: -6px;
+            right: -6px;
+            bottom: -6px;
+            border-radius: 50%;
+            background: var(--accent-gradient);
+            z-index: -1;
+            opacity: 0.5;
+        }
+
+        .team-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .designation {
+            color: #396afc;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .profile-summary {
+            font-size: 0.95rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .profile-full {
+            display: none;
+            text-align: left;
+            font-size: 0.9rem;
+            border-top: 1px solid var(--border-light);
+            padding-top: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .profile-full.active {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .profile-highlights {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            justify-content: center;
+            margin-top: 1.5rem;
+        }
+
+        .highlight-tag {
+            background: var(--secondary-bg);
+            color: var(--slate-blue);
+            font-size: 0.75rem;
+            padding: 0.3rem 0.8rem;
+            border-radius: 12px;
+            font-weight: 500;
+        }
+
+        .read-more-btn {
+            background: none;
+            border: none;
+            color: #396afc;
+            font-family: var(--font-heading);
+            font-weight: 600;
+            cursor: pointer;
+            font-size: 0.9rem;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .read-more-btn::after {
+            content: '+';
+            font-size: 1.2rem;
+            line-height: 1;
+        }
+
+        .read-more-btn.active::after {
+            content: '-';
+        }
+
+        /* Why Different */
+        .diff-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .diff-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+            font-family: var(--font-heading);
+            font-weight: 500;
+            color: var(--slate-blue);
+        }
+
+        .diff-icon {
+            width: 24px;
+            height: 24px;
+            background: var(--accent-gradient);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.8rem;
+        }
+
+        /* Contact Section */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            background: var(--white);
+            padding: 4rem;
+            border-radius: var(--border-radius);
+            box-shadow: var(--card-shadow);
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid var(--border-light);
+            border-radius: 8px;
+            font-family: var(--font-body);
+            background: var(--primary-bg);
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #396afc;
+        }
+
+        .form-group textarea {
+            height: 150px;
+            resize: vertical;
+        }
+
+        .contact-details h3 {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info-item h4 {
+            font-size: 1rem;
+            margin-bottom: 0.25rem;
+            color: var(--slate-blue);
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 200px;
+            background: var(--secondary-bg);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-light);
+            margin-top: 2rem;
+            border: 1px dashed var(--border-light);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--slate-blue);
+            color: white;
+            padding: 4rem 0 2rem 0;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 4rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-logo {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .footer-tagline {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+            max-width: 300px;
+        }
+
+        .footer-links h4 {
+            color: white;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: white;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.85rem;
+        }
+
+        /* Media Queries */
+        @media (max-width: 992px) {
+
+            .about-grid,
+            .smart-content-block,
+            .contact-container,
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .smart-content-block.reverse .smart-visual {
+                order: -1;
+            }
+
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+
+            .contact-container {
+                padding: 2rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 2rem;
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+                border-bottom: 1px solid var(--border-light);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .hamburger {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .section-padding {
+                padding: 4rem 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Sticky Navigation Bar -->
+    <nav>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="images/astrix-logo.png" alt="Astrix Medtech Logo" class="logo-img">
+            </div>
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle Menu">☰</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#smart">SMART</a></li>
+                <li><a href="#science">Science</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="container hero-content reveal">
+            <div class="badges">
+                <span class="badge">NIDHI-PRAYAS Funded</span>
+                <span class="badge">Incubated at MaDeIT</span>
+            </div>
+            <h1>Bridging the Gap Between <span class="text-gradient">Simulation and Survival.</span></h1>
+            <div class="gradient-divider"></div>
+            <p class="lead">A clinically driven deep-tech company developing evidence-based medical devices, simulation
+                platforms, and digital therapeutics for the future of healthcare.</p>
+            <div class="hero-btns">
+                <a href="#smart" class="btn btn-primary">Explore SMArT</a>
+                <a href="#contact" class="btn btn-outline">Contact the team</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section-padding bg-white" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <h2>Translational Science Meets <span class="text-gradient">Clinical Need</span></h2>
+                    <div class="gradient-divider"></div>
+                    <p>Astrix Medtech is a deep-tech company developing medical devices and digital solutions at the
+                        intersection of diagnostics, clinical simulation, and digital therapeutics. Grounded in clinical
+                        insight, translational research, and regulatory science, Astrix builds point-of-care
+                        diagnostics, simulation-based procedural training platforms, and AI-enabled companion
+                        applications.</p>
+                    <p>Supported by the NIDHI-PRAYAS Programme and incubated at MaDeIT (IIIT-DM Kancheepuram), Astrix
+                        addresses critical gaps in clinical care with evidence-based solutions designed for scalable
+                        global deployment.</p>
+                </div>
+                <div class="about-cards reveal">
+                    <div class="card">
+                        <h3>Vision</h3>
+                        <p>To redefine healthcare accessibility and procedural safety through scalable, clinically
+                            validated deep-tech innovations engineered in India for the world.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Mission</h3>
+                        <p>To deliver evidence-based medical devices and simulation technologies that empower healthcare
+                            professionals and improve patient outcomes globally.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Clinical-First Innovation</h3>
+                        <p>Every product is designed starting from the clinical problem, ensuring real-world utility,
+                            integration, and measurable impact in healthcare delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SMART Simulator Section -->
+    <section class="section-padding bg-soft" id="smart">
+        <div class="container">
+            <div class="smart-header reveal">
+                <h2>SMART</h2>
+                <div class="subheadline">Simulation-based Management of Airway Training</div>
+                <div class="gradient-divider center"></div>
+                <p>A next-generation airway management simulator designed to transform procedural training through
+                    objective assessment, real-time feedback, scalable simulation, and evidence-based educational
+                    engineering.</p>
+            </div>
+
+            <!-- Intro Overview -->
+            <div class="smart-content-block reveal">
+                <div class="smart-text">
+                    <h3>Reimagining Procedural Education</h3>
+                    <p>SMART is an advanced airway management simulation platform developed to address one of the most
+                        critical gaps in procedural medical education — the lack of affordable, scalable,
+                        feedback-driven airway training systems capable of objectively evaluating trainee performance.
+                    </p>
+                    <p>Traditional airway simulators often rely heavily on instructor observation, subjective
+                        assessment, and expensive proprietary systems that are difficult to deploy across institutions
+                        at scale. SMART reimagines airway training through sensor-enabled procedural analytics,
+                        real-time feedback systems, and integrated educational technology designed specifically for
+                        modern simulation-based healthcare education.</p>
+                    <p>The platform combines translational clinical engineering, simulation pedagogy, procedural
+                        analytics, and scalable hardware architecture to create a training ecosystem capable of
+                        supporting medical colleges, nursing institutions, emergency medicine programs, simulation
+                        centers, and healthcare workforce development initiatives.</p>
+                </div>
+                <div class="smart-visual">
+                    <div class="mock-ui">
+                        <div class="mock-header" style="width: 60%;"></div>
+                        <div class="mock-header" style="width: 40%; height: 10px; margin-bottom: 20px;"></div>
+                        <div class="mock-chart"></div>
+                        <div style="display:flex; justify-content:space-between; margin-top:10px;">
+                            <div class="mock-header"
+                                style="width: 25%; height: 40px; background: rgba(57,106,252,0.1);"></div>
+                            <div class="mock-header"
+                                style="width: 25%; height: 40px; background: rgba(255,65,108,0.1);"></div>
+                            <div class="mock-header"
+                                style="width: 25%; height: 40px; background: rgba(142,45,226,0.1);"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Clinical Problem -->
+            <div class="smart-content-block reverse reveal">
+                <div class="smart-visual">
+                    <div class="mock-ui">
+                        <div
+                            style="text-align:center; font-family:var(--font-heading); color:var(--text-light); margin-bottom:20px;">
+                            Current Limitations</div>
+                        <div class="mock-bars"
+                            style="height: 150px; justify-content:center; align-items:flex-end; gap:20px;">
+                            <div class="mock-bar" style="height: 90%; background: #ff4d4d; width: 40px;"></div>
+                            <div class="mock-bar" style="height: 70%; background: #ff794d; width: 40px;"></div>
+                            <div class="mock-bar" style="height: 40%; background: #ffb34d; width: 40px;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="smart-text">
+                    <h3>The Clinical Problem</h3>
+                    <p>Airway management remains one of the most critical lifesaving procedural skills in emergency
+                        medicine, anesthesia, intensive care, trauma care, and prehospital medicine. Despite its
+                        importance, procedural competency is often difficult to standardize due to variability in
+                        instructor assessment, limited access to advanced simulators, and insufficient opportunities for
+                        repetitive deliberate practice.</p>
+                    <p>Existing airway training systems are frequently prohibitively expensive for widespread
+                        institutional deployment, dependent on instructor availability, incapable of providing objective
+                        procedural analytics, unable to quantify trainee performance metrics, difficult to integrate
+                        into scalable educational ecosystems, and limited in accessibility for low-resource
+                        institutions.</p>
+                    <p>The consequences of inadequate airway training include procedural delays, increased complication
+                        rates, reduced trainee confidence, and compromised patient safety.</p>
+                </div>
+            </div>
+
+            <!-- The Solution & Science -->
+            <div class="smart-content-block reveal">
+                <div class="smart-text">
+                    <h3>The SMART Solution & Science</h3>
+                    <p>SMART is a multi-modal, sensor-enabled airway management simulator designed to bridge the gap
+                        between procedural training and measurable competency assessment.</p>
+                    <p>SMART integrates real-time procedural feedback systems, quantitative performance scoring,
+                        sensor-based airway instrumentation tracking, LMS integration, and digital trainee analytics. It
+                        enables repetitive instructor-independent practice with objective evaluation metrics, procedural
+                        timing analysis, and competency benchmarking within scalable educational deployment models.</p>
+                    <p><strong>The Science:</strong> Built on sensor-based procedural assessment systems and multi-modal
+                        evaluation architecture. It utilizes embedded electronics for procedural tracking, real-time
+                        trainee guidance algorithms, and procedural analytics scoring systems. Grounded in translational
+                        clinical engineering methodologies, simulation pedagogy principles, and competency-based medical
+                        education integration.</p>
+                </div>
+                <div class="smart-visual">
+                    <div class="mock-ui" style="align-items:center; justify-content:center;">
+                        <div
+                            style="width: 150px; height: 150px; border-radius: 50%; border: 8px solid var(--secondary-bg); position:relative;">
+                            <div
+                                style="position:absolute; top:-8px; left:-8px; right:-8px; bottom:-8px; border-radius:50%; border: 8px solid transparent; border-top-color: #396afc; border-right-color: #8E2DE2; transform: rotate(45deg);">
+                            </div>
+                            <div
+                                style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); font-family:var(--font-heading); font-size:1.5rem; color:var(--slate-blue); font-weight:700;">
+                                98%</div>
+                        </div>
+                        <div style="margin-top:20px; font-family:var(--font-heading); color:var(--text-light);">
+                            Procedural Competency Score</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="reveal">
+                <h3 style="text-align:center; font-size: 2rem; margin-top: 4rem;">Platform Features</h3>
+                <div class="gradient-divider center"></div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h4>Real-Time Feedback</h4>
+                        <p>Immediate procedural guidance during airway insertion and manipulation.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Objective Scoring</h4>
+                        <p>Quantitative assessment metrics for precise competency evaluation.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>LMS Integration</h4>
+                        <p>Seamless integration with institutional learning management systems.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Self-Paced Learning</h4>
+                        <p>Enables repetitive independent practice without continuous instructor supervision.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Low-Cost Scalability</h4>
+                        <p>Designed for broader accessibility across medical institutions globally.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Clinical Validation</h4>
+                        <p>Built closely with clinical experts and simulation educator input.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Instructor Dashboard</h4>
+                        <p>Centralized platform for trainee monitoring and comprehensive analytics.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Procedural Analytics</h4>
+                        <p>Performance tracking, precise timing metrics, and competency benchmarking.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Modular Architecture</h4>
+                        <p>Expandable hardware and software ecosystem for future developments.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>Simulation-Based Assessment</h4>
+                        <p>Actively supports competency-driven educational frameworks.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Validation & Impact -->
+            <div class="smart-content-block reveal" style="margin-top: 5rem;">
+                <div class="smart-text">
+                    <h3>Validation & Roadmap</h3>
+                    <p>Our phased development strategy includes proof-of-concept development, prototype refinement, and
+                        direct simulation educator feedback integration. We are focused on iterative engineering
+                        validation and institutional pilot deployment to reach our TRL-6 to TRL-7 advancement goals.</p>
+                    <p>The roadmap features future AI-assisted procedural analytics, cloud-based educational dashboards,
+                        multicenter validation studies, and a scalable manufacturing strategy. The long-term vision
+                        includes a comprehensive procedural simulation ecosystem for specialties beyond airway
+                        management.</p>
+                </div>
+                <div class="smart-text">
+                    <h3>Expected Clinical & Educational Impact</h3>
+                    <p>SMART aims to drive improved patient safety outcomes, enhance trainee confidence, and standardize
+                        procedural assessment. It provides scalable simulation-based healthcare education, improved
+                        competency tracking, and reduced dependence on subjective evaluation.</p>
+                    <p>By democratizing access to advanced simulation technologies, SMART increases accessibility for
+                        institutions with limited simulation infrastructure, supporting workforce training scalability
+                        and competency-based medical education frameworks globally.</p>
+                </div>
+            </div>
+
+            <!-- Executive Summary -->
+            <div class="exec-summary reveal">
+                <h3>Executive Summary</h3>
+                <p>“SMART is a next-generation airway management simulation platform developed to improve procedural
+                    competency through objective assessment, real-time feedback, and scalable educational technology.
+                    Designed to address the limitations of traditional airway simulators, SMART integrates
+                    sensor-enabled procedural analytics, quantitative scoring systems, and digital learning integration
+                    to support competency-based medical education. The platform combines translational clinical
+                    engineering, simulation pedagogy, embedded electronics, and procedural analytics to create an
+                    affordable and scalable training ecosystem for medical colleges, nursing institutions, emergency
+                    medicine programs, and simulation centers.”</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Science & Regulatory Excellence -->
+    <section class="section-padding bg-white" id="science">
+        <div class="container reveal">
+            <div style="text-align:center;">
+                <h2>Science & <span class="text-gradient">Regulatory Excellence</span></h2>
+                <div class="gradient-divider center"></div>
+                <p style="max-width:800px; margin: 0 auto;">Astrix Medtech is built on a foundation of translational
+                    medicine, FDA regulatory expertise, IND submissions, clinical validation, evidence-based
+                    engineering, and deep experience in gene therapy and biologics.</p>
+            </div>
+
+            <div class="timeline-grid">
+                <div class="timeline-item">GCP</div>
+                <div class="timeline-item">GLP</div>
+                <div class="timeline-item">GMP</div>
+                <div class="timeline-item">IND / IDE</div>
+                <div class="timeline-item">Clinical Trials</div>
+                <div class="timeline-item">Regulatory Strategy</div>
+                <div class="timeline-item">Translational Medicine</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Astrix is Different -->
+    <section class="section-padding bg-soft" id="different">
+        <div class="container reveal">
+            <div style="text-align:center; margin-bottom: 3rem;">
+                <h2>Why Astrix is <span class="text-gradient">Different</span></h2>
+                <div class="gradient-divider center"></div>
+            </div>
+
+            <div class="diff-grid">
+                <div class="diff-item">
+                    <div class="diff-icon">✓</div>
+                    Clinically driven innovation
+                </div>
+                <div class="diff-item">
+                    <div class="diff-icon">✓</div>
+                    Regulatory-first development
+                </div>
+                <div class="diff-item">
+                    <div class="diff-icon">✓</div>
+                    Evidence-based engineering
+                </div>
+                <div class="diff-item">
+                    <div class="diff-icon">✓</div>
+                    Affordable scalable simulation
+                </div>
+                <div class="diff-item">
+                    <div class="diff-icon">✓</div>
+                    Translational medical science
+                </div>
+                <div class="diff-item">
+                    <div class="diff-icon">✓</div>
+                    India-origin global healthcare technology
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="section-padding bg-white" id="team">
+        <div class="container reveal">
+            <div style="text-align:center;">
+                <h2>Our <span class="text-gradient">Team</span></h2>
+                <div class="gradient-divider center"></div>
+            </div>
+
+            <div class="team-grid">
+                <!-- Profile 1 -->
+                <div class="team-card">
+                    <div class="profile-img">SV</div>
+                    <h3>Dr. Shiv Kumar Viswanathan</h3>
+                    <div class="designation">Founder & Lead Scientist</div>
+                    <p class="profile-summary">Physician Assistant–trained clinical scientist, translational medicine
+                        specialist, and regulatory consultant.</p>
+
+                    <button class="read-more-btn" onclick="toggleProfile('profile-shiv', this)">Read More</button>
+
+                    <div class="profile-full" id="profile-shiv">
+                        <p>Dr. Shiv Kumar Viswanathan is a Physician Assistant–trained clinical scientist, translational
+                            medicine specialist, and regulatory consultant with experience spanning cardiovascular
+                            genetics, molecular biology, gene therapy, regulatory affairs, clinical research, and
+                            healthcare innovation.</p>
+                        <p>He began his clinical training at Madras Medical Mission under cardiology and cardiac surgery
+                            specialists before working in Pediatric Intensive Care under Dr. Devi Shetty. His early
+                            clinical experience contributed to his interest in translational medicine and healthcare
+                            innovation.</p>
+                        <p>Dr. Viswanathan earned his Ph.D. in Molecular and Developmental Biology from the University
+                            of Cincinnati, where his research focused on the molecular development of the sinoatrial
+                            node. His postdoctoral work in Hypertrophic Cardiomyopathy identified South Asian–specific
+                            genetic mutations associated with inherited cardiac disease and contributed to low-cost
+                            precision genetic diagnostics.</p>
+                        <p>His work has received recognition through American Heart Association fellowships and awards
+                            in genomic and precision medicine.</p>
+                        <p>Professionally, he has contributed to FDA regulatory programs involving gene therapy products
+                            targeting X-SCID, sickle cell disease, and β-thalassemia, supporting IND submissions through
+                            work in translational safety, assay development, regulatory operations, and clinical trial
+                            strategy.</p>
+                        <p>He currently advises biotechnology and medical technology companies on FDA regulatory
+                            pathways, translational medicine strategy, and clinical development. At Astrix Medtech, he
+                            leads scientific strategy, regulatory planning, and innovation development.</p>
+
+                        <div class="profile-highlights">
+                            <span class="highlight-tag">Physician Assistant training</span>
+                            <span class="highlight-tag">Translational medicine</span>
+                            <span class="highlight-tag">FDA regulatory consulting</span>
+                            <span class="highlight-tag">Gene therapy IND applications</span>
+                            <span class="highlight-tag">Cardiovascular genetics</span>
+                            <span class="highlight-tag">University of Cincinnati research</span>
+                            <span class="highlight-tag">Biotech consulting</span>
+                            <span class="highlight-tag">Medical innovation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile 2 -->
+                <div class="team-card">
+                    <div class="profile-img">DP</div>
+                    <h3>Dr. Dinker Pai</h3>
+                    <div class="designation">Simulation Specialist</div>
+                    <p class="profile-summary">Healthcare educator, simulation specialist, and general surgeon with
+                        leadership experience in SBHE.</p>
+
+                    <button class="read-more-btn" onclick="toggleProfile('profile-dinker', this)">Read More</button>
+
+                    <div class="profile-full" id="profile-dinker">
+                        <p>Dr. Dinker Pai is a healthcare educator, simulation specialist, and general surgeon with
+                            leadership experience in Simulation-Based Healthcare Education (SBHE). He currently serves
+                            as Professor of Surgery and Director of the Medical Simulation Centre at Mahatma Gandhi
+                            Medical College and Research Institute, Puducherry.</p>
+                        <p>Dr. Pai is certified as a Healthcare Simulation Educator (CHSE) by the Society for Simulation
+                            in Healthcare (USA) and has completed simulation training programs including Monash
+                            University’s NHET-SIM certification and the Bristol Boston Simulation Masterclass.</p>
+                        <p>His expertise includes simulation pedagogy, crisis resource management, faculty development,
+                            curriculum design, simulation center operations, interdisciplinary emergency response
+                            training, and patient safety.</p>
+                        <p>Dr. Pai serves as Vice President of the Pan Asia Simulation Society in Healthcare and has
+                            contributed to faculty training initiatives, simulation curriculum development, and
+                            healthcare education programs across Asia.</p>
+                        <p>He has authored textbook chapters and peer-reviewed publications in healthcare simulation.
+                        </p>
+                        <p>At Astrix Medtech, Dr. Pai contributes to simulation pedagogy, educational validation,
+                            procedural training frameworks, and clinical simulation strategy.</p>
+
+                        <div class="profile-highlights">
+                            <span class="highlight-tag">Healthcare simulation leadership</span>
+                            <span class="highlight-tag">Simulation pedagogy</span>
+                            <span class="highlight-tag">CHSE certification</span>
+                            <span class="highlight-tag">Crisis resource management</span>
+                            <span class="highlight-tag">International simulation education</span>
+                            <span class="highlight-tag">Patient safety advocacy</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile 3 -->
+                <div class="team-card">
+                    <div class="profile-img">BK</div>
+                    <h3>Bhuvana Shiv Kumar</h3>
+                    <div class="designation">Operations & Analytics</div>
+                    <p class="profile-summary">Operations, analytics, and healthcare systems professional experienced in
+                        process optimization.</p>
+
+                    <button class="read-more-btn" onclick="toggleProfile('profile-bhuvana', this)">Read More</button>
+
+                    <div class="profile-full" id="profile-bhuvana">
+                        <p>Bhuvana Shiv Kumar is an operations, analytics, and healthcare systems professional with
+                            experience spanning healthcare technology, scientific research, business operations, and
+                            process optimization.</p>
+                        <p>She has served as Senior Operations & Data Specialist at Functional Formularies in the United
+                            States, with experience in operational strategy, workflow optimization, analytics, and
+                            systems management within regulated and data-driven environments.</p>
+                        <p>SAS certified and experienced in analytics, management systems, scientific coordination, and
+                            operational development, she has worked across healthcare operations, research support,
+                            business intelligence, and process improvement.</p>
+                        <p>Her areas of work include data systems management, process development, reporting systems,
+                            workflow optimization, and cross-functional coordination.</p>
+                        <p>At Astrix Medtech, she contributes to operational strategy, systems coordination, analytics
+                            integration, and organizational development.</p>
+
+                        <div class="profile-highlights">
+                            <span class="highlight-tag">Operations and analytics</span>
+                            <span class="highlight-tag">Healthcare data systems</span>
+                            <span class="highlight-tag">SAS certification</span>
+                            <span class="highlight-tag">Workflow optimization</span>
+                            <span class="highlight-tag">Research and business operations</span>
+                            <span class="highlight-tag">Process development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section-padding bg-soft" id="contact">
+        <div class="container reveal">
+            <div style="text-align:center; margin-bottom: 3rem;">
+                <h2>Get In <span class="text-gradient">Touch</span></h2>
+                <div class="gradient-divider center"></div>
+                <p>Partner with us to transform simulation-based healthcare education and translational medtech.</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-details">
+                    <h3>Contact Information</h3>
+
+                    <div class="contact-info-item">
+                        <h4>Address</h4>
+                        <p>Astrix Medtech LLP<br>Flat No. 6, Vijay Apartments<br>No. 43, Second Main Road<br>Gandhi
+                            Nagar, Adyar<br>Chennai – 600020<br>Tamil Nadu, India</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h4>Phone</h4>
+                        <p>+91 6374789514</p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h4>Email</h4>
+                        <p><a href="mailto:astrixmedtech@gmail.com" style="color: #396afc;">astrixmedtech@gmail.com</a>
+                        </p>
+                    </div>
+
+                    <div class="contact-info-item">
+                        <h4>Websites</h4>
+                        <p>
+                            <a href="https://astrixmedtech.com" style="color: #396afc;">astrixmedtech.com</a><br>
+                            <a href="https://astrixmedtech.in" style="color: #396afc;">astrixmedtech.in</a>
+                        </p>
+                    </div>
+
+                    <div class="map-placeholder">
+                        <span style="font-family: var(--font-heading); font-weight: 500;">[ Map Integration Placeholder
+                            ]</span>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Institution / Organization">
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-logo">
+                        <img src="Astrix-logo-BlueRed-Cropped.png" alt="Astrix Medtech Logo" class="logo-img"
+                            style="height: 100px;">
+                    </div>
+                    <p class="footer-tagline">Clinical insight. Translational engineering. Scalable healthcare
+                        innovation.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#smart">SMART Simulator</a></li>
+                        <li><a href="#science">Science & Regulatory</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#different">Why Astrix</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy;
+                <script>document.write(new Date().getFullYear())</script> Astrix Medtech LLP. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburgerBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // Smooth Scrolling for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 80, // Account for sticky header
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Team Profile Toggle
+        function toggleProfile(id, btn) {
+            const profile = document.getElementById(id);
+            profile.classList.toggle('active');
+            btn.classList.toggle('active');
+
+            if (profile.classList.contains('active')) {
+                btn.innerHTML = 'Read Less';
+            } else {
+                btn.innerHTML = 'Read More';
+            }
+        }
+
+        // Scroll Reveal Animation
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100;
+
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+
+        window.addEventListener("scroll", reveal);
+        // Trigger once on load
+        reveal();
+    </script>
+</body>
+
+</html>
